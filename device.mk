@@ -25,13 +25,3 @@ PRODUCT_PACKAGES += \
 # Screen
 TARGET_SCREEN_WIDTH := 1080
 TARGET_SCREEN_HEIGHT := 2340
-
-# EROFS utils
-PRODUCT_PACKAGES += \
-    mkfs.erofs.recovery \
-    dump.erofs.recovery \
-    fsck.erofs.recovery
-
-# Charger
-PRODUCT_PACKAGES += \
-    charger_res_images
