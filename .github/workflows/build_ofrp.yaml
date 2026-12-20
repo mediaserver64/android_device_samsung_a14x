@@ -66,11 +66,6 @@ jobs:
           git clone --branch fox-12.1 https://github.com/mediaserver64/android_device_samsung_a14x.git device/samsung/a14x
         working-directory: ./fox-12.1
 
-      - name: Apply recovery patch
-        run: |
-          git -C bootable/recovery apply --3way "$GITHUB_WORKSPACE/twrp-recovery/0001-fix-twrp-prepare-super-mappings-in-TWRP.patch"
-        working-directory: ./fox-12.1
-      
       - name: Build Recovery
         run: |
           set +e
